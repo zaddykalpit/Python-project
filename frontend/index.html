@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Disaster Risk Intelligence Dashboard | Kavrepalanchok, Nepal</title>
+    <meta name="description" content="An interactive Spatial Decision Support System (SDSS) for multi-hazard disaster risk intelligence, weighted overlay analysis, and exposure mapping.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Leaflet CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- HEADER -->
+        <header class="main-header">
+            <div class="header-title">
+                <i data-lucide="shield-alert" class="icon-hazard"></i>
+                <div>
+                    <h1>Disaster Risk Intelligence Dashboard</h1>
+                    <p class="subtitle">Multi-Hazard Risk Assessment & Exposure Analysis • Kavrepalanchok, Nepal</p>
+                </div>
+            </div>
+            <div class="header-meta">
+                <span class="badge badge-pulse">
+                    <span class="pulse-dot"></span> Active Session
+                </span>
+                <div class="system-status">
+                    <i data-lucide="database" class="small-icon"></i>
+                    <span>PostGIS Connected</span>
+                </div>
+            </div>
+        </header>
+
+        <div class="dashboard-grid">
+            <!-- LEFT PANEL: CONTROLS -->
+            <aside class="panel left-panel">
+                <!-- HAZARD WEIGHTS CARD -->
+                <div class="card control-card">
+                    <div class="card-header">
+                        <i data-lucide="sliders" class="card-icon"></i>
+                        <h2>Weighted Hazard Overlay</h2>
+                    </div>
+                    <p class="card-desc">Adjust hazard weights. Sliders auto-balance to sum to 100%.</p>
+                    
+                    <div class="sliders-container">
+                        <!-- FLOOD WEIGHT -->
+                        <div class="slider-group">
+                            <div class="slider-label-row">
+                                <span class="slider-title"><i data-lucide="droplet" class="icon-flood icon-sm"></i> Flood Hazard</span>
+                                <span class="slider-val" id="val-flood">40%</span>
+                            </div>
+                            <input type="range" id="weight-flood" class="weight-slider" min="0" max="100" value="40">
+                        </div>
+                        
+                        <!-- LANDSLIDE WEIGHT -->
+                        <div class="slider-group">
+                            <div class="slider-label-row">
+                                <span class="slider-title"><i data-lucide="mountain" class="icon-landslide icon-sm"></i> Landslide</span>
+                                <span class="slider-val" id="val-landslide">40%</span>
+                            </div>
+                            <input type="range" id="weight-landslide" class="weight-slider" min="0" max="100" value="40">
+                        </div>
+                        
+                        <!-- EARTHQUAKE WEIGHT -->
+                        <div class="slider-group">
+                            <div class="slider-label-row">
+                                <span class="slider-title"><i data-lucide="activity" class="icon-earthquake icon-sm"></i> Earthquake (PGA)</span>
+                                <span class="slider-val" id="val-earthquake">20%</span>
+                            </div>
+                            <input type="range" id="weight-earthquake" class="weight-slider" min="0" max="100" value="20">
+                        </div>
+                    </div>
+                    
+                    <button id="btn-calculate" class="btn btn-primary btn-glow">
+                        <i data-lucide="cpu"></i> Compute Multi-Hazard Risk
+                    </button>
+                </div>
+
+                <!-- LAYER CONTROLLER CARD -->
+                <div class="card layers-card">
+                    <div class="card-header">
+                        <i data-lucide="layers" class="card-icon"></i>
+                        <h2>Layer Management</h2>
+                    </div>
+                    
+                    <div class="layers-list">
+                        <!-- BOUNDARY LAYER -->
+                        <label class="layer-item">
+                            <input type="checkbox" id="layer-boundary" checked>
+                            <span class="custom-checkbox"></span>
+                            <span class="layer-name">District Boundary</span>
+                            <i data-lucide="square" class="layer-icon text-muted"></i>
+                        </label>
+                        
+                        <!-- CRITICAL INFRASTRUCTURE -->
+                        <div class="layer-category-title">Exposure Vectors</div>
+                        <label class="layer-item">
+                            <input type="checkbox" id="layer-schools" checked>
+                            <span class="custom-checkbox"></span>
+                            <span class="layer-name">Schools (Point)</span>
+                            <i data-lucide="graduation-cap" class="layer-icon icon-school-color"></i>
+                        </label>
+                        <label class="layer-item">
+                            <input type="checkbox" id="layer-hospitals" checked>
+                            <span class="custom-checkbox"></span>
+                            <span class="layer-name">Hospitals (Point)</span>
+                            <i data-lucide="heart-pulse" class="layer-icon icon-hospital-color"></i>
+                        </label>
+                        
+                        <!-- HAZARD RASTERS -->
+                        <div class="layer-category-title">Hazard Raster Overlays</div>
+                        <label class="layer-item">
+                            <input type="radio" name="raster-overlay" id="raster-none" checked>
+                            <span class="custom-radio"></span>
+                            <span class="layer-name">None (Basemap Only)</span>
+                        </label>
+                        <label class="layer-item">
+                            <input type="radio" name="raster-overlay" id="raster-flood">
+                            <span class="custom-radio"></span>
+                            <span class="layer-name">Flood Susceptibility</span>
+                            <i data-lucide="droplet" class="layer-icon icon-flood"></i>
+                        </label>
+                        <label class="layer-item">
+                            <input type="radio" name="raster-overlay" id="raster-landslide">
+                            <span class="custom-radio"></span>
+                            <span class="layer-name">Landslide Susceptibility</span>
+                            <i data-lucide="mountain" class="layer-icon icon-landslide"></i>
+                        </label>
+                        <label class="layer-item">
+                            <input type="radio" name="raster-overlay" id="raster-earthquake">
+                            <span class="custom-radio"></span>
+                            <span class="layer-name">Earthquake Hazard (PGA)</span>
+                            <i data-lucide="activity" class="layer-icon icon-earthquake"></i>
+                        </label>
+                        <label class="layer-item">
+                            <input type="radio" name="raster-overlay" id="raster-population">
+                            <span class="custom-radio"></span>
+                            <span class="layer-name">Population Density</span>
+                            <i data-lucide="users" class="layer-icon icon-pop"></i>
+                        </label>
+                        <label class="layer-item">
+                            <input type="radio" name="raster-overlay" id="raster-risk">
+                            <span class="custom-radio"></span>
+                            <span class="layer-name">Combined Multi-Hazard Risk</span>
+                            <i data-lucide="alert-triangle" class="layer-icon icon-risk"></i>
+                        </label>
+                    </div>
+                </div>
+            </aside>
+
+            <!-- CENTER VIEWPORT: MAP -->
+            <main class="map-viewport">
+                <div id="map"></div>
+                
+                <!-- Map Legend Overlay -->
+                <div id="map-legend" class="map-legend card glass">
+                    <h3 id="legend-title">Combined Risk Level</h3>
+                    <div id="legend-gradient" class="legend-gradient risk-gradient"></div>
+                    <div class="legend-labels">
+                        <span>Low</span>
+                        <span>Medium</span>
+                        <span>High</span>
+                    </div>
+                </div>
+                
+                <div class="map-loader" id="map-loader">
+                    <div class="spinner"></div>
+                    <span>Processing Spatial Analysis...</span>
+                </div>
+            </main>
+
+            <!-- RIGHT PANEL: ANALYTICS -->
+            <aside class="panel right-panel">
+                <!-- STATS SUMMARY CARDS -->
+                <div class="stats-grid">
+                    <div class="stat-card glass">
+                        <span class="stat-title">High Risk Area</span>
+                        <h3 id="stat-high-area">--%</h3>
+                        <i data-lucide="alert-octagon" class="stat-icon icon-high"></i>
+                    </div>
+                    <div class="stat-card glass">
+                        <span class="stat-title">Population in High Risk</span>
+                        <h3 id="stat-high-pop">--</h3>
+                        <i data-lucide="users" class="stat-icon icon-pop"></i>
+                    </div>
+                </div>
+
+                <!-- ANALYTICS CHARTS -->
+                <div class="card chart-card">
+                    <div class="card-header">
+                        <i data-lucide="pie-chart" class="card-icon"></i>
+                        <h2>Risk Area & Population Distribution</h2>
+                    </div>
+                    <div class="chart-container-row">
+                        <div class="chart-box">
+                            <canvas id="chart-area"></canvas>
+                        </div>
+                        <div class="chart-box">
+                            <canvas id="chart-population"></canvas>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card chart-card">
+                    <div class="card-header">
+                        <i data-lucide="bar-chart-3" class="card-icon"></i>
+                        <h2>Exposed Infrastructures (Schools & Hospitals)</h2>
+                    </div>
+                    <div class="chart-container-full">
+                        <canvas id="chart-facilities"></canvas>
+                    </div>
+                </div>
+
+                <!-- VULNERABLE FACILITIES LIST -->
+                <div class="card table-card">
+                    <div class="card-header">
+                        <i data-lucide="shield-alert" class="card-icon"></i>
+                        <h2>Top Vulnerable Facilities</h2>
+                    </div>
+                    <div class="table-container">
+                        <table id="table-vulnerable">
+                            <thead>
+                                <tr>
+                                    <th>Facility Name</th>
+                                    <th>Type</th>
+                                    <th>Exposure Score</th>
+                                    <th>Capacity</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td colspan="4" class="text-center text-muted py-4">
+                                        Adjust sliders and click "Compute Multi-Hazard Risk" to load exposure rankings.
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </aside>
+        </div>
+    </div>
+
+    <!-- Leaflet JS -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <!-- Custom Application JS -->
+    <script src="js/api_client.js"></script>
+    <script src="js/map.js"></script>
+    <script src="js/ui_controller.js"></script>
+</body>
+</html>

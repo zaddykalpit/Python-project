@@ -1,0 +1,308 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 2,
+        "name": "Dhulikhel Hospital #2",
+        "type": "Hospital",
+        "subtype": "District Hospital",
+        "beds": 188,
+        "doctors": 27,
+        "structure": "RCC Frame (Reinforced Concrete)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5580, 
+          27.6223
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 3,
+        "name": "Banepa Primary Health Center #3",
+        "type": "Hospital",
+        "subtype": "Primary Health Center",
+        "beds": 25,
+        "doctors": 10,
+        "structure": "Brick Masonry in Cement Mortar"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.52544868698693,
+          27.63650520232118
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 4,
+        "name": "Banepa Hospital #4",
+        "type": "Hospital",
+        "subtype": "Primary Health Center",
+        "beds": 47,
+        "doctors": 9,
+        "structure": "Brick Masonry in Cement Mortar"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5196, 27.6295
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 5,
+        "name": "Bethanchowk Hospital #5",
+        "type": "Hospital",
+        "subtype": "Primary Health Center",
+        "beds": 25,
+        "doctors": 10,
+        "structure": "RCC Frame (Reinforced Concrete)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.50216934391209,
+          27.654050418142265
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 6,
+        "name": "Panauti Hospital #6",
+        "type": "Hospital",
+        "subtype": "Primary Health Center",
+        "beds": 49,
+        "doctors": 6,
+        "structure": "Brick Masonry in Cement Mortar"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.51577518690321,
+          27.58937103889796
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 7,
+        "name": "Banepa Primary Health Center #7",
+        "type": "Hospital",
+        "subtype": "Health Post",
+        "beds": 7,
+        "doctors": 2,
+        "structure": "Timber Frame Structure"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.58468959738785,
+          27.596433998270495
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 8,
+        "name": "Bethanchowk Hospital #8",
+        "type": "Hospital",
+        "subtype": "Health Post",
+        "beds": 2,
+        "doctors": 2,
+        "structure": "Timber Frame Structure"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.52237472622535,
+          27.558466635616455
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 9,
+        "name": "Namobuddha Health Post #9",
+        "type": "Hospital",
+        "subtype": "Health Post",
+        "beds": 2,
+        "doctors": 1,
+        "structure": "RCC Frame (Reinforced Concrete)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+         85.5452, 27.5287
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 10,
+        "name": "Bhumlu Hospital #10",
+        "type": "Hospital",
+        "subtype": "Health Post",
+        "beds": 8,
+        "doctors": 1,
+        "structure": "Stone Masonry in Mud Mortar"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.73795105795865,
+          27.517344598237813
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 11,
+        "name": "Panchkhal Hospital #11",
+        "type": "Hospital",
+        "subtype": "Health Post",
+        "beds": 2,
+        "doctors": 1,
+        "structure": "Timber Frame Structure"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.62048547012635,
+          27.380876845520877
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 12,
+        "name": "Temal Community Clinic #12",
+        "type": "Hospital",
+        "subtype": "Health Post",
+        "beds": 7,
+        "doctors": 2,
+        "structure": "Stone Masonry in Mud Mortar"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.67857273330308,
+          27.44214441889819
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 13,
+        "name": "Roshi Hospital #13",
+        "type": "Hospital",
+        "subtype": "Health Post",
+        "beds": 2,
+        "doctors": 2,
+        "structure": "Brick Masonry in Cement Mortar"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.63864517296506,
+          27.688919087812934
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 14,
+        "name": "Bethanchowk Hospital #14",
+        "type": "Hospital",
+        "subtype": "Health Post",
+        "beds": 6,
+        "doctors": 3,
+        "structure": "RCC Frame (Reinforced Concrete)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.55726824760774,
+          27.45870698244049
+        ]
+      }
+    },
+   
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 16,
+        "name": "Roshi Community Clinic #16",
+        "type": "Hospital",
+        "subtype": "Health Post",
+        "beds": 7,
+        "doctors": 1,
+        "structure": "RCC Frame (Reinforced Concrete)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.76202213222777,
+          27.641101792793435
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 17,
+        "name": "Chauri Deurali Primary Health Center #17",
+        "type": "Hospital",
+        "subtype": "Health Post",
+        "beds": 10,
+        "doctors": 2,
+        "structure": "Timber Frame Structure"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.78287868838314,
+          27.56430688674361
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 18,
+        "name": "Mahabharat Community Clinic #18",
+        "type": "Hospital",
+        "subtype": "Health Post",
+        "beds": 4,
+        "doctors": 1,
+        "structure": "Stone Masonry in Mud Mortar"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.54019270803681,
+          27.473465506921404
+        ]
+      }
+    }
+  ]
+}

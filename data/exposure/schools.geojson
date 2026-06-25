@@ -1,0 +1,1258 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 1,
+        "name": "Kathmandu University#1",
+        "type": "University",
+        "subtype": "University",
+        "students": 388,
+        "teachers": 16,
+        "structure": "RCC Frame (Reinforced Concrete)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+           85.5386 , 27.6196 
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 1,
+        "name": "Roshi Gokuleshwor Secondary School #1",
+        "type": "School",
+        "subtype": "Secondary",
+        "students": 388,
+        "teachers": 16,
+        "structure": "Stone Masonry in Mud Mortar"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.8646382851678,
+          27.606511794046135
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 2,
+        "name": "Mandandeupur Academy #2",
+        "type": "School",
+        "subtype": "Secondary",
+        "students": 260,
+        "teachers": 13,
+        "structure": "Stone Masonry in Mud Mortar"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.60728609829106,
+          27.41416240843208
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 3,
+        "name": "Temal Model School #3",
+        "type": "School",
+        "subtype": "Secondary",
+        "students": 357,
+        "teachers": 16,
+        "structure": "Stone Masonry in Mud Mortar"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.45190914341839,
+          27.54156816483287
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 4,
+        "name": "Temal Gokuleshwor Secondary School #4",
+        "type": "School",
+        "subtype": "Higher Secondary",
+        "students": 583,
+        "teachers": 29,
+        "structure": "RCC Frame (Reinforced Concrete)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.50141011063093,
+          27.52932471500362
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 5,
+        "name": "Khanikhola Bal Niketan School #5",
+        "type": "School",
+        "subtype": "Higher Secondary",
+        "students": 684,
+        "teachers": 32,
+        "structure": "Brick Masonry in Cement Mortar"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.68869362598248,
+          27.339035234096464
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 6,
+        "name": "Mandandeupur Sanjiwani School #6",
+        "type": "School",
+        "subtype": "Secondary",
+        "students": 182,
+        "teachers": 7,
+        "structure": "Stone Masonry in Mud Mortar"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.8413241582895,
+          27.60237251532163
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 7,
+        "name": "Dhulikhel Secondary School #7",
+        "type": "School",
+        "subtype": "Higher Secondary",
+        "students": 644,
+        "teachers": 26,
+        "structure": "Stone Masonry in Mud Mortar"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.65990353575589,
+          27.558448048876798
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 8,
+        "name": "Dhulikhel Academy #8",
+        "type": "School",
+        "subtype": "Secondary",
+        "students": 389,
+        "teachers": 20,
+        "structure": "RCC Frame (Reinforced Concrete)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.73660035383693,
+          27.485361155716575
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 9,
+        "name": "Mahabharat Prithvi Secondary School #9",
+        "type": "School",
+        "subtype": "Secondary",
+        "students": 347,
+        "teachers": 14,
+        "structure": "Stone Masonry in Mud Mortar"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.58909289679599,
+          27.591676437176368
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 10,
+        "name": "Mahabharat Model School #10",
+        "type": "School",
+        "subtype": "Secondary",
+        "students": 362,
+        "teachers": 22,
+        "structure": "RCC Frame (Reinforced Concrete)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5796399248908,
+          27.545357319798892
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 11,
+        "name": "Mahabharat Secondary School #11",
+        "type": "School",
+        "subtype": "Secondary",
+        "students": 487,
+        "teachers": 23,
+        "structure": "Brick Masonry in Cement Mortar"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.49921203841303,
+          27.509618281892095
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 12,
+        "name": "Mahabharat Model School #12",
+        "type": "School",
+        "subtype": "Secondary",
+        "students": 188,
+        "teachers": 10,
+        "structure": "Stone Masonry in Mud Mortar"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.65202115467419,
+          27.631756950490708
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 13,
+        "name": "Bhumlu Prithvi Secondary School #13",
+        "type": "School",
+        "subtype": "Primary",
+        "students": 128,
+        "teachers": 6,
+        "structure": "RCC Frame (Reinforced Concrete)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.60556593428103,
+          27.4371594207339
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 14,
+        "name": "Khanikhola Saraswati Primary School #14",
+        "type": "School",
+        "subtype": "Secondary",
+        "students": 388,
+        "teachers": 16,
+        "structure": "Brick Masonry in Cement Mortar"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.53089857413188,
+          27.517450714282578
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 15,
+        "name": "Bethanchowk Secondary School #15",
+        "type": "School",
+        "subtype": "Higher Secondary",
+        "students": 699,
+        "teachers": 38,
+        "structure": "RCC Frame (Reinforced Concrete)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.47760911637256,
+          27.448777889728103
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 16,
+        "name": "Dhulikhel Sanjiwani School #16",
+        "type": "School",
+        "subtype": "Higher Secondary",
+        "students": 719,
+        "teachers": 36,
+        "structure": "Brick Masonry in Cement Mortar"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.79407772047652,
+          27.487440593428953
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 17,
+        "name": "Panauti Janajyoti Secondary School #17",
+        "type": "School",
+        "subtype": "Secondary",
+        "students": 401,
+        "teachers": 17,
+        "structure": "RCC Frame (Reinforced Concrete)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.65421137433044,
+          27.506005093889854
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 18,
+        "name": "Khanikhola Prithvi Secondary School #18",
+        "type": "School",
+        "subtype": "Primary",
+        "students": 83,
+        "teachers": 4,
+        "structure": "Timber Frame Structure"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.43279962221938,
+          27.573016624261758
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 19,
+        "name": "Mandandeupur Gokuleshwor Secondary School #19",
+        "type": "School",
+        "subtype": "Secondary",
+        "students": 432,
+        "teachers": 22,
+        "structure": "Brick Masonry in Cement Mortar"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.54749665739537,
+          27.5266439910961
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 20,
+        "name": "Roshi Bal Niketan School #20",
+        "type": "School",
+        "subtype": "Secondary",
+        "students": 221,
+        "teachers": 13,
+        "structure": "Stone Masonry in Mud Mortar"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.6067255190221,
+          27.539376659775442
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 21,
+        "name": "Panauti Kavre Secondary School #21",
+        "type": "School",
+        "subtype": "Higher Secondary",
+        "students": 545,
+        "teachers": 21,
+        "structure": "RCC Frame (Reinforced Concrete)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.57812724583219,
+          27.47290599049716
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 22,
+        "name": "Bethanchowk Prithvi Secondary School #22",
+        "type": "School",
+        "subtype": "Secondary",
+        "students": 353,
+        "teachers": 21,
+        "structure": "Timber Frame Structure"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.68034260715747,
+          27.490140263738155
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 23,
+        "name": "Mandandeupur Kavre Secondary School #23",
+        "type": "School",
+        "subtype": "Primary",
+        "students": 70,
+        "teachers": 3,
+        "structure": "Stone Masonry in Mud Mortar"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.59886899833265,
+          27.658348627265827
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 24,
+        "name": "Mahabharat Janajyoti Secondary School #24",
+        "type": "School",
+        "subtype": "Secondary",
+        "students": 273,
+        "teachers": 14,
+        "structure": "Brick Masonry in Cement Mortar"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.44234492258896,
+          27.423686890740406
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 25,
+        "name": "Namobuddha Devi High School #25",
+        "type": "School",
+        "subtype": "Secondary",
+        "students": 203,
+        "teachers": 9,
+        "structure": "Timber Frame Structure"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.58640164904281,
+          27.580729392728124
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 26,
+        "name": "Banepa Gokuleshwor Secondary School #26",
+        "type": "School",
+        "subtype": "Higher Secondary",
+        "students": 743,
+        "teachers": 34,
+        "structure": "Stone Masonry in Mud Mortar"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.56752746658776,
+          27.515197235195124
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 27,
+        "name": "Bethanchowk Academy #27",
+        "type": "School",
+        "subtype": "Secondary",
+        "students": 476,
+        "teachers": 19,
+        "structure": "RCC Frame (Reinforced Concrete)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.69938285786436,
+          27.448036613566735
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 28,
+        "name": "Bhumlu Devi High School #28",
+        "type": "School",
+        "subtype": "Secondary",
+        "students": 197,
+        "teachers": 8,
+        "structure": "Stone Masonry in Mud Mortar"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.68931783773104,
+          27.41567878447428
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 29,
+        "name": "Bethanchowk Secondary School #29",
+        "type": "School",
+        "subtype": "Secondary",
+        "students": 221,
+        "teachers": 10,
+        "structure": "Brick Masonry in Cement Mortar"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.41623553808921,
+          27.574844559066108
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 30,
+        "name": "Bhumlu Sanjiwani School #30",
+        "type": "School",
+        "subtype": "Primary",
+        "students": 106,
+        "teachers": 6,
+        "structure": "Stone Masonry in Mud Mortar"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.66097471837082,
+          27.648091800164238
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 31,
+        "name": "Mahabharat Model School #31",
+        "type": "School",
+        "subtype": "Secondary",
+        "students": 328,
+        "teachers": 16,
+        "structure": "RCC Frame (Reinforced Concrete)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.70446614494412,
+          27.42202974944292
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 32,
+        "name": "Dhulikhel Saraswati Primary School #32",
+        "type": "School",
+        "subtype": "Higher Secondary",
+        "students": 500,
+        "teachers": 25,
+        "structure": "Stone Masonry in Mud Mortar"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.43457443149468,
+          27.411961733388985
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 33,
+        "name": "Mahabharat Academy #33",
+        "type": "School",
+        "subtype": "Secondary",
+        "students": 431,
+        "teachers": 20,
+        "structure": "RCC Frame (Reinforced Concrete)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.79136193250069,
+          27.552884516718805
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 34,
+        "name": "Mandandeupur Bal Niketan School #34",
+        "type": "School",
+        "subtype": "Primary",
+        "students": 140,
+        "teachers": 5,
+        "structure": "Stone Masonry in Mud Mortar"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.57540919460592,
+          27.610541694713476
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 35,
+        "name": "Dhulikhel Devi High School #35",
+        "type": "School",
+        "subtype": "Higher Secondary",
+        "students": 658,
+        "teachers": 27,
+        "structure": "Stone Masonry in Mud Mortar"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.72796546348503,
+          27.577827672936046
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 36,
+        "name": "Mandandeupur Kavre Secondary School #36",
+        "type": "School",
+        "subtype": "Primary",
+        "students": 137,
+        "teachers": 5,
+        "structure": "RCC Frame (Reinforced Concrete)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.64977143357228,
+          27.719006362051864
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 37,
+        "name": "Bhumlu Sanjiwani School #37",
+        "type": "School",
+        "subtype": "Secondary",
+        "students": 295,
+        "teachers": 15,
+        "structure": "Stone Masonry in Mud Mortar"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.49988092935381,
+          27.42217044233991
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 38,
+        "name": "Banepa Saraswati Primary School #38",
+        "type": "School",
+        "subtype": "Secondary",
+        "students": 380,
+        "teachers": 16,
+        "structure": "Stone Masonry in Mud Mortar"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.4770398183568,
+          27.499550504762652
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 39,
+        "name": "Roshi Devi High School #39",
+        "type": "School",
+        "subtype": "Secondary",
+        "students": 364,
+        "teachers": 19,
+        "structure": "Stone Masonry in Mud Mortar"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.76869186618435,
+          27.637924816623965
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 40,
+        "name": "Chauri Deurali Kavre Secondary School #40",
+        "type": "School",
+        "subtype": "Secondary",
+        "students": 280,
+        "teachers": 11,
+        "structure": "Brick Masonry in Cement Mortar"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.62659771430431,
+          27.411179184815776
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 41,
+        "name": "Roshi Saraswati Primary School #41",
+        "type": "School",
+        "subtype": "Secondary",
+        "students": 477,
+        "teachers": 19,
+        "structure": "RCC Frame (Reinforced Concrete)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.48153294152117,
+          27.388720223961766
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 42,
+        "name": "Chauri Deurali Prithvi Secondary School #42",
+        "type": "School",
+        "subtype": "Higher Secondary",
+        "students": 734,
+        "teachers": 40,
+        "structure": "RCC Frame (Reinforced Concrete)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.6969856687783,
+          27.449968195129923
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 43,
+        "name": "Chauri Deurali Academy #43",
+        "type": "School",
+        "subtype": "Higher Secondary",
+        "students": 609,
+        "teachers": 38,
+        "structure": "Stone Masonry in Mud Mortar"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.52619140222,
+          27.55682776397141
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 44,
+        "name": "Mahabharat Saraswati Primary School #44",
+        "type": "School",
+        "subtype": "Primary",
+        "students": 54,
+        "teachers": 3,
+        "structure": "Brick Masonry in Cement Mortar"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.60448518707386,
+          27.397467336734113
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 45,
+        "name": "Temal Saraswati Primary School #45",
+        "type": "School",
+        "subtype": "Primary",
+        "students": 143,
+        "teachers": 7,
+        "structure": "RCC Frame (Reinforced Concrete)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.42046058590633,
+          27.44783942969205
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 46,
+        "name": "Mahabharat Janajyoti Secondary School #46",
+        "type": "School",
+        "subtype": "Secondary",
+        "students": 326,
+        "teachers": 17,
+        "structure": "RCC Frame (Reinforced Concrete)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.57407402080189,
+          27.409663546797503
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 47,
+        "name": "Roshi Janajyoti Secondary School #47",
+        "type": "School",
+        "subtype": "Higher Secondary",
+        "students": 589,
+        "teachers": 38,
+        "structure": "Brick Masonry in Cement Mortar"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.60554499432423,
+          27.492755261432595
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 48,
+        "name": "Bethanchowk Devi High School #48",
+        "type": "School",
+        "subtype": "Higher Secondary",
+        "students": 745,
+        "teachers": 32,
+        "structure": "Timber Frame Structure"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.63698966981435,
+          27.378970736194766
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 49,
+        "name": "Banepa Devi High School #49",
+        "type": "School",
+        "subtype": "Higher Secondary",
+        "students": 705,
+        "teachers": 46,
+        "structure": "Brick Masonry in Cement Mortar"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.53549352316578,
+          27.628734383838257
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 50,
+        "name": "Bhumlu Kavre Secondary School #50",
+        "type": "School",
+        "subtype": "Secondary",
+        "students": 302,
+        "teachers": 13,
+        "structure": "Brick Masonry in Cement Mortar"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.47247019321212,
+          27.57733394024612
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 51,
+        "name": "Panauti Saraswati Primary School #51",
+        "type": "School",
+        "subtype": "Primary",
+        "students": 130,
+        "teachers": 5,
+        "structure": "Stone Masonry in Mud Mortar"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.74856926155593,
+          27.42961496481521
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 52,
+        "name": "Panauti Saraswati Primary School #52",
+        "type": "School",
+        "subtype": "Secondary",
+        "students": 156,
+        "teachers": 7,
+        "structure": "RCC Frame (Reinforced Concrete)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.7860475235164,
+          27.56355123082308
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 53,
+        "name": "Mandandeupur Academy #53",
+        "type": "School",
+        "subtype": "Higher Secondary",
+        "students": 569,
+        "teachers": 37,
+        "structure": "Brick Masonry in Cement Mortar"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.74221233509076,
+          27.444406827439316
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 54,
+        "name": "Bhumlu Prithvi Secondary School #54",
+        "type": "School",
+        "subtype": "Secondary",
+        "students": 214,
+        "teachers": 12,
+        "structure": "RCC Frame (Reinforced Concrete)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.62959316086621,
+          27.62345371189598
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 55,
+        "name": "Khanikhola Janajyoti Secondary School #55",
+        "type": "School",
+        "subtype": "Secondary",
+        "students": 247,
+        "teachers": 13,
+        "structure": "RCC Frame (Reinforced Concrete)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.62101519602601,
+          27.513896452339164
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 56,
+        "name": "Mandandeupur Janajyoti Secondary School #56",
+        "type": "School",
+        "subtype": "Secondary",
+        "students": 264,
+        "teachers": 10,
+        "structure": "Stone Masonry in Mud Mortar"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.71250163968527,
+          27.444430393643554
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 57,
+        "name": "Roshi Model School #57",
+        "type": "School",
+        "subtype": "Higher Secondary",
+        "students": 593,
+        "teachers": 35,
+        "structure": "Brick Masonry in Cement Mortar"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.64093499086893,
+          27.708068669191306
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 58,
+        "name": "Mahabharat Saraswati Primary School #58",
+        "type": "School",
+        "subtype": "Primary",
+        "students": 58,
+        "teachers": 3,
+        "structure": "RCC Frame (Reinforced Concrete)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.43258189099576,
+          27.555297724129264
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 59,
+        "name": "Mandandeupur Kavre Secondary School #59",
+        "type": "School",
+        "subtype": "Secondary",
+        "students": 320,
+        "teachers": 14,
+        "structure": "RCC Frame (Reinforced Concrete)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.45391236916151,
+          27.4605371715686
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 60,
+        "name": "Bhumlu Model School #60",
+        "type": "School",
+        "subtype": "Higher Secondary",
+        "students": 641,
+        "teachers": 27,
+        "structure": "Brick Masonry in Cement Mortar"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.62680757423364,
+          27.498790128305817
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 61,
+        "name": "Khanikhola Gokuleshwor Secondary School #61",
+        "type": "School",
+        "subtype": "Secondary",
+        "students": 302,
+        "teachers": 14,
+        "structure": "Stone Masonry in Mud Mortar"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.54748768422188,
+          27.43351790736275
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 62,
+        "name": "Mandandeupur Sanjiwani School #62",
+        "type": "School",
+        "subtype": "Higher Secondary",
+        "students": 747,
+        "teachers": 35,
+        "structure": "RCC Frame (Reinforced Concrete)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.562863587193,
+          27.565991608275745
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 63,
+        "name": "Dhulikhel Janajyoti Secondary School #63",
+        "type": "School",
+        "subtype": "Secondary",
+        "students": 258,
+        "teachers": 16,
+        "structure": "Stone Masonry in Mud Mortar"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.67904394453294,
+          27.46688056265493
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 64,
+        "name": "Mahabharat Secondary School #64",
+        "type": "School",
+        "subtype": "Higher Secondary",
+        "students": 662,
+        "teachers": 34,
+        "structure": "Stone Masonry in Mud Mortar"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.63823912420435,
+          27.510959487432604
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": 65,
+        "name": "Mandandeupur Sanjiwani School #65",
+        "type": "School",
+        "subtype": "Higher Secondary",
+        "students": 743,
+        "teachers": 47,
+        "structure": "Stone Masonry in Mud Mortar"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.57133389532567,
+          27.636392364463145
+        ]
+      }
+    }
+  ]
+}
